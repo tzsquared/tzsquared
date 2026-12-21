@@ -58,10 +58,10 @@ Outside of programming, I spend my time running and lifting, and I am passionate
 <h2 align="center">Featured projects</h2>
 
 <!--START_SECTION:repos-->
+- **[Progetto-Estivo-Lab-2](https://github.com/tzsquared/Progetto-Estivo-Lab-2)** — Progetto Estivo Laboratorio 2 Università di Pisa A.A. 24/25
 - **[CacciaAlTesoroSAM](https://github.com/tzsquared/CacciaAlTesoroSAM)** — App Android (Jetpack Compose) per cacce al tesoro interattive. Supporta ruoli Master/Player, geofencing con Proximity Alert, persistenza Room e comunicazione Bluetooth per i risultati. UI in stile pixel art con animazioni Lottie dinamiche basate sulla posizione GPS. Progetto accademico per il corso di Sviluppo App Mobile. &nbsp;·&nbsp; ★ 1
 - **[Progetto-SAW-UniPi](https://github.com/tzsquared/Progetto-SAW-UniPi)** — Diario fitness personale per monitorare allenamenti, misurazioni corporee e abitudini, con integrazione Strava e supporto PWA. &nbsp;·&nbsp; ★ 1
 - **[ProgettoConnectionLab3](https://github.com/tzsquared/ProgettoConnectionLab3)**
-- **[Progetto-Estivo-Lab-2](https://github.com/tzsquared/Progetto-Estivo-Lab-2)** — Progetto Estivo Laboratorio 2 Università di Pisa A.A. 24/25
 <!--END_SECTION:repos-->
 
 <h2 align="center">Connect</h2>
