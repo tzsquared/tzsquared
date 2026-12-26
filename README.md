@@ -48,13 +48,6 @@ Outside of programming, I spend my time running and lifting, and I am passionate
   />
 </p>
 
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/wakatime?username=f720a764-dbea-41e4-b716-435f5a9cf0f5&layout=compact&hide_border=true&theme=transparent"
-    alt="WakaTime coding activity"
-  />
-</p>
-
 <h2 align="center">Featured projects</h2>
 
 <!--START_SECTION:repos-->
